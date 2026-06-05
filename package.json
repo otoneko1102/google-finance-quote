@@ -46,7 +46,7 @@
   },
   "homepage": "https://github.com/otnc/google-finance-quote#readme",
   "dependencies": {
-    "axios": "^1.13.6"
+    "axios": "^1.17.0"
   },
   "devDependencies": {
     "@types/axios": "^0.14.4",
