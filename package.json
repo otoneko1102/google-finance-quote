@@ -1,6 +1,6 @@
 {
   "name": "google-finance-quote",
-  "version": "5.0.2",
+  "version": "5.0.3",
   "description": "Node Google Finance API wrapper for free. No API key is required!",
   "main": "dist/cjs/index.js",
   "types": "dist/index.d.ts",
