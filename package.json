@@ -46,12 +46,12 @@
   },
   "homepage": "https://github.com/betterlib/google-finance-quote#readme",
   "dependencies": {
-    "axios": "^1.13.6"
+    "axios": "^1.22.0"
   },
   "devDependencies": {
     "@types/axios": "^0.14.4",
-    "@types/node": "^25.4.0",
-    "prettier": "^3.8.0",
+    "@types/node": "^25.9.13",
+    "prettier": "^3.10.3",
     "typescript": "^5.9.3"
   }
 }
